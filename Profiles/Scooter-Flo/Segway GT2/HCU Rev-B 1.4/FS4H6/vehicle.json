@@ -365,14 +365,28 @@
     "rgb_left": {
       "mode": "off",
       "color": "#FF0000",
-      "blinker_color": "#FF6E00"
+      "blinker_color": "#FF6E00",
+      "effect": "static"
     },
     "rgb_right": {
       "mode": "off",
       "color": "#FF0000",
-      "blinker_color": "#FF6E00"
+      "blinker_color": "#FF6E00",
+      "effect": "static"
     },
-    "note": "Lampen externer CAN-Nodes (docs/can_nodes.md). Bremslicht: Bremshebel immer; Reku nur mit regen.enabled ab min_current_a (beide Motoren zusammen); Tempomat-Bremsen ab cruise_brake.min_current_a."
+    "rgb_effects": {
+      "brightness_percent": 100,
+      "speed": 0,
+      "brake_overlay": false,
+      "blinker_overlay": false,
+      "rgb_2": "off",
+      "rgb_3": "off"
+    },
+    "horn": {
+      "enabled": true,
+      "button": "horn"
+    },
+    "note": "Lampen externer CAN-Nodes (docs/can_nodes.md). Bremslicht: Bremshebel immer; Reku nur mit regen.enabled ab min_current_a (beide Motoren zusammen); Tempomat-Bremsen ab cruise_brake.min_current_a. RGB-Leuchtmuster (effect, rgb_effects) und Hupe: docs/rgb_effects.md."
   },
   "display": {
     "enabled": true,
