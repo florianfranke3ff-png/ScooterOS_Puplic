@@ -5,6 +5,11 @@
     "name": "Segway GT2 HCU Rev-B (SLAVE)",
     "pcb_id": "HCU Rev-B ESP32-S3 1.4",
     "pcb_vendor": "Dark Monster / Scooter Flo",
+    "role": "slave",
+    "link": {
+      "transport": "i2c",
+      "bus": "i2c_shared"
+    },
     "microcontroller": {
       "installed": true,
       "family": "esp32",
@@ -26,11 +31,12 @@
     "spi": [
       {
         "id": "spi_cc1101",
-        "installed": true,
+        "installed": false,
         "sclk_gpio": 39,
         "mosi_gpio": 40,
         "miso_gpio": 20,
-        "cs_gpio": 41
+        "cs_gpio": 41,
+        "note": "Auf HCU Rev B (Schaltplan 2026-11-20) nicht bestueckt/nicht verbunden"
       }
     ],
     "uart": [
@@ -48,9 +54,10 @@
       },
       {
         "id": "uart_lte",
-        "installed": true,
+        "installed": false,
         "tx_gpio": 17,
-        "rx_gpio": 18
+        "rx_gpio": 18,
+        "note": "Auf HCU Rev B (Schaltplan 2026-11-20) nicht bestueckt/nicht verbunden"
       }
     ],
     "can": [],
@@ -73,21 +80,23 @@
       },
       {
         "id": "cc1101",
-        "installed": true,
+        "installed": false,
         "model": "CC1101",
         "connection": "spi",
         "address": {
           "bus": "spi_cc1101",
           "cs_pin": 41
         },
-        "gdo0_gpio": 10
+        "gdo0_gpio": 10,
+        "note": "Auf HCU Rev B (Schaltplan 2026-11-20) nicht bestueckt/nicht verbunden"
       },
       {
         "id": "lte_a7608e",
-        "installed": true,
+        "installed": false,
         "model": "A7608E-H",
         "connection": null,
-        "address": null
+        "address": null,
+        "note": "Auf HCU Rev B (Schaltplan 2026-11-20) nicht bestueckt/nicht verbunden"
       },
       {
         "id": "fingerprint",
@@ -122,7 +131,8 @@
       },
       "signal": "analog",
       "model": "GL5528",
-      "measurement": "relative_light"
+      "measurement": "relative_light",
+      "note": "Auf Rev B vorhanden; geschaltet/gelesen vom Master (connection \"node\" in der Master-bios.json)"
     },
     "display_light_sensor": {
       "installed": false,
@@ -143,7 +153,8 @@
       },
       "signal": "analog",
       "model": "MCP9700T-E/TT",
-      "measurement": "celsius"
+      "measurement": "celsius",
+      "note": "Auf Rev B vorhanden; geschaltet/gelesen vom Master (connection \"node\" in der Master-bios.json)"
     },
     "ambient_humidity": {
       "installed": false,
@@ -164,13 +175,14 @@
     "lights": [
       {
         "id": "rear_brake",
-        "installed": true,
+        "installed": false,
         "connection": "gpio",
         "address": {
           "pin": 11
         },
         "control": "on_off",
-        "active_level": "high"
+        "active_level": "high",
+        "note": "Auf HCU Rev B (Schaltplan 2026-11-20) nicht bestueckt/nicht verbunden"
       },
       {
         "id": "blinker_left",
@@ -180,7 +192,8 @@
           "pin": 13
         },
         "control": "on_off",
-        "active_level": "high"
+        "active_level": "high",
+        "note": "Auf Rev B vorhanden; geschaltet/gelesen vom Master (connection \"node\" in der Master-bios.json)"
       },
       {
         "id": "blinker_right",
@@ -190,47 +203,52 @@
           "pin": 14
         },
         "control": "on_off",
-        "active_level": "high"
+        "active_level": "high",
+        "note": "Auf Rev B vorhanden; geschaltet/gelesen vom Master (connection \"node\" in der Master-bios.json)"
       },
       {
         "id": "matrix_brake_ws2812",
-        "installed": true,
+        "installed": false,
         "connection": "gpio",
         "address": {
           "pin": 1
         },
         "control": "ws2812",
-        "led_count": null
+        "led_count": null,
+        "note": "Auf HCU Rev B (Schaltplan 2026-11-20) nicht bestueckt/nicht verbunden"
       },
       {
         "id": "xlight_ws2812",
-        "installed": true,
+        "installed": false,
         "connection": "gpio",
         "address": {
           "pin": 2
         },
         "control": "ws2812",
-        "led_count": null
+        "led_count": null,
+        "note": "Auf HCU Rev B (Schaltplan 2026-11-20) nicht bestueckt/nicht verbunden"
       },
       {
         "id": "floor_left_ws2812",
-        "installed": true,
+        "installed": false,
         "connection": "gpio",
         "address": {
           "pin": 48
         },
         "control": "ws2812",
-        "led_count": null
+        "led_count": null,
+        "note": "Auf HCU Rev B (Schaltplan 2026-11-20) nicht bestueckt/nicht verbunden"
       },
       {
         "id": "floor_right_ws2812",
-        "installed": true,
+        "installed": false,
         "connection": "gpio",
         "address": {
           "pin": 47
         },
         "control": "ws2812",
-        "led_count": null
+        "led_count": null,
+        "note": "Auf HCU Rev B (Schaltplan 2026-11-20) nicht bestueckt/nicht verbunden"
       },
       {
         "id": "lightbar_ws2812",
@@ -240,26 +258,27 @@
           "pin": 42
         },
         "control": "ws2812",
-        "led_count": null
+        "led_count": null,
+        "note": "Auf Rev B vorhanden; geschaltet/gelesen vom Master (connection \"node\" in der Master-bios.json)"
       }
     ],
     "buzzer": {
-      "installed": true,
+      "installed": false,
       "connection": "gpio",
       "address": {
         "pin": 21
       },
       "control": "on_off",
-      "note": "PAM8907 DIN: Piezo, genauer Treiber vor Ansteuerung pruefen"
+      "note": "Auf HCU Rev B (Schaltplan 2026-11-20) nicht bestueckt/nicht verbunden"
     },
     "audio_pwm": {
-      "installed": true,
+      "installed": false,
       "connection": "gpio",
       "address": {
         "pin": 6
       },
       "control": "pwm",
-      "note": "PAM8302A"
+      "note": "Nicht bestueckt. ACHTUNG: S_IO6 liegt im Schaltplan auf der GND-Leitung von C20/C21 - IO6 nie als Ausgang HIGH schalten"
     },
     "fingerprint_buffer_enable": {
       "installed": true,
@@ -270,12 +289,13 @@
       "active_level": "low"
     },
     "status_led": {
-      "installed": true,
+      "installed": false,
       "connection": "gpio",
       "address": {
         "pin": 38
       },
-      "active_level": "high"
+      "active_level": "high",
+      "note": "Auf HCU Rev B (Schaltplan 2026-11-20) nicht bestueckt/nicht verbunden"
     }
   },
   "displays": [],
