@@ -2,10 +2,10 @@
   "project": "ScooterOS",
   "board": "esp32s3-wroom1-n16r8",
   "chip": "ESP32-S3",
-  "version": "0.1.56",
+  "version": "0.1.59",
   "channel": "lab",
-  "size": 3483808,
-  "sha256": "b58d46233a2fce8221930b05bc4452d39c201fd0e097a1267acb1e51334a60ef",
+  "size": 3534432,
+  "sha256": "2e5ce1abce2d616faa435ea8b55ab3594c6d4a7469234d489cd05d9ca632190f",
   "url": "https://raw.githubusercontent.com/florianfranke3ff-png/ScooterOS_Puplic/main/ESP32-S3-WROOM-1/ESP32S3_N16R8/ScooterOS_ESP32S3_N16R8.bin",
   "test_only": true,
   "warning": "UNSIGNED DEVELOPMENT OTA; NO CONNECTED DRIVETRAIN"
