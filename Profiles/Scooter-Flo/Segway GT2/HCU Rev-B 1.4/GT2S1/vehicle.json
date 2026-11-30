@@ -211,7 +211,9 @@
         "rear_brake_current_a": 10,
         "front_regen_current_a": 5,
         "rear_regen_current_a": 5,
-        "speed_limit_kmh": 35
+        "speed_limit_kmh": 35,
+        "front_zero_start": true,
+        "rear_zero_start": true
       },
       {
         "id": "drive",
@@ -221,7 +223,9 @@
         "rear_brake_current_a": 10,
         "front_regen_current_a": 5,
         "rear_regen_current_a": 5,
-        "speed_limit_kmh": 40
+        "speed_limit_kmh": 40,
+        "front_zero_start": true,
+        "rear_zero_start": true
       },
       {
         "id": "race",
@@ -231,8 +235,11 @@
         "rear_brake_current_a": 10,
         "front_regen_current_a": 5,
         "rear_regen_current_a": 5,
-        "speed_limit_kmh": 99
+        "speed_limit_kmh": 99,
+        "front_zero_start": true,
+        "rear_zero_start": true
       }
-    ]
+    ],
+    "zero_start_off_kmh": 2.5
   }
 }
