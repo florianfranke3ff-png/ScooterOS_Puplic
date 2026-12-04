@@ -23,3 +23,10 @@ Dieses öffentliche Repository enthält Firmware-Artefakte, nach ESP32-Modul und
 ## Firmware-Katalog (nur Prüfung)
 
 ScooterOS kann die Board-spezifischen verfügbaren Firmware-Versionen aus [firmware-index.json](firmware-index.json) ermitteln. **Dieser Katalog ist unsigniert und ermöglicht noch kein OTA-Flash.** [Dokumentation](docs/firmware-catalog.md).
+
+## Online-Profile (BIOS und vehicle.json)
+
+Die Online-Profile (Profil-ID + Prüfzahl) liegen **nicht mehr hier**, sondern nur noch auf **scooteros.de**
+(`https://scooteros.de/dl/registry/<ID>.json`). Ab App 0.3.15 und Firmware 0.1.60 laden App und Einrichtungsseite
+von dort; ältere Stände bitte aktualisieren.
+
